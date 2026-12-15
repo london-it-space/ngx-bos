@@ -1,0 +1,1 @@
+var t=[{path:``,loadComponent:()=>import(`./chunk-Dbsz_T4F.js`).then(o=>o.OrdersComponent)}];export{t as routes};

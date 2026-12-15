@@ -1,0 +1,1 @@
+var t=[{path:``,loadComponent:()=>import(`./chunk-DfrqH3b5.js`).then(o=>o.TasksComponent)}];export{t as routes};
